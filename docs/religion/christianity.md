@@ -19,6 +19,7 @@ Creio em Deus Pai, todo-poderoso, criador do Céu e da Terra e em Jesus Cristo, 
 10. Não cobiçar as coisas alheias.
 
 ## 1.3. Os pecados mortais e os 7 pecados capitais
+- Os sete pecados capitais, também conhecidos como as dores da alma.
 
 ## 1.4. Literatura
 - A Bíblia em 52 semanas, por Kimberly Moore.
