@@ -63,6 +63,6 @@ O egoísmo como o pai de todos os males. O orgulho e o egoísmo sempre andaram d
     - 9, Ação e Reação
     - Sinal Verde
 
-- Fonte viva, por Emmanuel e Chico Xavier.
-    - 3, Pensamento e Vida
-    - Vinha de luz
+- Fonte viva, por Emmanuel e Chico Xavier.    
+    - 3, Vinha de luz
+    - Pensamento e Vida
