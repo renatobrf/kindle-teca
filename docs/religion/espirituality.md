@@ -56,13 +56,13 @@ O egoísmo como o pai de todos os males. O orgulho e o egoísmo sempre andaram d
 - Em O Livro dos Espíritos, o codificador Allan Kardec e os espíritos apontam que a base de todas as leis divinas está no amor ao próximo.
 - O amor é a mais pura e elevada "lei de atração" do universo, capaz de harmonizar os seres e acelerar o progresso espiritual.
 
-## 2.3. Coleção A vida no mundo espiritual
-Por André Luiz e Chico Xavier.
+## 2.3. Coleções literárias
 
-- Ação e Reação
-- Sinal Verde
+- A vida no mundo espiritual, por André Luiz e Chico Xavier.
+    - 3, Missionários da luz 
+    - 9, Ação e Reação
+    - Sinal Verde
 
-Por Emmanuel e Chico Xavier.
-
-- Pensamento e Vida
-- Vinha de luz
+- Fonte viva, por Emmanuel e Chico Xavier.
+    - 3, Pensamento e Vida
+    - Vinha de luz
