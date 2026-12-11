@@ -66,3 +66,6 @@ O egoísmo como o pai de todos os males. O orgulho e o egoísmo sempre andaram d
 - Fonte viva, por Emmanuel e Chico Xavier.    
     - 3, Vinha de luz
     - Pensamento e Vida
+
+- Domingas e Carlos Baccelli
+    - Hospital dos Médiuns
