@@ -69,3 +69,4 @@ O egoísmo como o pai de todos os males. O orgulho e o egoísmo sempre andaram d
 
 - Domingas e Carlos Baccelli
     - Hospital dos Médiuns
+        - Comenta ensinamentos de Chico Xavier como a sombra do abacateiro, a paciência, e o equilibrio.
