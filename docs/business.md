@@ -38,7 +38,7 @@
     - Lead by example.
 - 🔉 Podcast: [A Bit of Optimist](https://open.spotify.com/show/0wjYlCNxLDgFUUjZMaP6Dx)
 
-## Scott Gallowey
+## Scott Galloway
 - 📚 O que é ser homem
 - 🎞️ TED presentation: [How the US Is Destroying Young People’s Future](https://www.youtube.com/watch?v=qEJ4hkpQW8E)
 - 🔉 Podcast: [The Prof G](https://open.spotify.com/show/5Ob5psTjoUtIGYxKUp2QVy)
