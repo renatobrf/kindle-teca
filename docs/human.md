@@ -41,6 +41,7 @@
         - 1 código: desinflar o ego.
         - 2 código: empatia.
         - 3 código: paciência.
+        - 4 código: os que tem sede de justiça.
 - O Código da Inteligência
 - Prisioneiros da mente (os cárceres mentais)
 - Gerencie suas emoções
