@@ -7,6 +7,9 @@
     max-width: 100%;
     width: 100%;
 }  
+.md-typeset ul ol {
+    list-style-type: decimal;
+}
 body {
     font-size: small;
 } 
