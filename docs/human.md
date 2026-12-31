@@ -38,10 +38,11 @@
         - GEEI - gasto de energia emocional inútil.
         - Ruminar perdas e frustrações e sofrer por antecipação destroem o presente: o único tempo em que é possivel ser feliz.
     - O Homem mais feliz da história
-        - 1 código: desinflar o ego.
-        - 2 código: empatia.
-        - 3 código: paciência.
-        - 4 código: os que tem sede de justiça.
+        1. código: desinflar o ego
+        2. código: empatia
+        3. código: paciência
+        4. código: os que tem sede de justiça
+        5. código: compaixão
 - O Código da Inteligência
 - Prisioneiros da mente (os cárceres mentais)
 - Gerencie suas emoções
